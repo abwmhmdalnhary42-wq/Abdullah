@@ -1,0 +1,8 @@
+pyTelegramBotAPI
+python-telegram-bot
+google-generativeai
+google-genai
+requests
+yfinance
+flask
+gunicorn
